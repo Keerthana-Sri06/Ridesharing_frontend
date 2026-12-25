@@ -1,0 +1,77 @@
+/* BookingPage.css */
+
+.booking-page {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #0d3b2e; /* dark green theme background */
+  color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.booking-page h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #4ade80; /* bright green */
+}
+
+.booking-page p {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #e0f2f1; /* light greenish white */
+}
+
+.booking-page label {
+  display: block;
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 15px;
+  color: #c8e6c9;
+}
+
+.booking-page input[type="number"] {
+  margin-top: 10px;
+  width: 80px;
+  padding: 8px;
+  font-size: 16px;
+  text-align: center;
+  border-radius: 8px;
+  border: 2px solid #4ade80;
+  outline: none;
+  background: #064e3b;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.booking-page input[type="number"]:focus {
+  border-color: #22c55e;
+  box-shadow: 0px 0px 6px rgba(34, 197, 94, 0.7);
+}
+
+.booking-page .modal-actions {
+  margin-top: 30px;
+}
+
+.confirm-btn {
+  background: #22c55e; /* emerald green */
+  color: #fff;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.confirm-btn:hover {
+  background: #16a34a;
+  transform: scale(1.05);
+}
+
+.confirm-btn:active {
+  transform: scale(0.95);
+}

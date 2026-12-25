@@ -1,0 +1,85 @@
+/* PaymentPage.css */
+
+.payment-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  background: #f9fafb; /* light background */
+  padding: 2rem;
+}
+
+.payment-page h2 {
+  color: #064e3b; /* deep green */
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.payment-page p {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+  color: #374151; /* neutral gray */
+}
+
+.payment-page strong {
+  color: #059669; /* emerald green highlight */
+}
+
+/* Primary Payment Button */
+.pay-btn {
+  margin-top: 1.5rem;
+  padding: 0.75rem 2rem;
+  background: #10b981; /* emerald green */
+  color: white;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
+  transition: all 0.3s ease;
+}
+
+.pay-btn:hover {
+  background: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(5, 150, 105, 0.4);
+}
+
+.pay-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Cancel Button (secondary) */
+.cancel-btn {
+  margin-top: 1rem;
+  padding: 0.7rem 2rem;
+  background: transparent;
+  color: #ef4444; /* red */
+  font-size: 1rem;
+  border: 2px solid #ef4444;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cancel-btn:hover {
+  background: #fee2e2; /* soft red background */
+  color: #b91c1c; /* darker red text */
+  border-color: #b91c1c;
+  transform: translateY(-2px);
+}
+
+/* Success Message */
+.success-message {
+  margin-top: 1rem;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  background: #ecfdf5; /* soft green */
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-weight: 500;
+}

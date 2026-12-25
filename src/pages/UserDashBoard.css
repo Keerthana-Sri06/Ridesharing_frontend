@@ -1,0 +1,90 @@
+.user-dashboard {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+.dashboard-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #2cb67d;
+}
+
+.dashboard-section {
+  background: #f9f9f9;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.ride-search-form,
+.feedback-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.ride-search-form input,
+.feedback-form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.ride-search-form button,
+.feedback-form button,
+.booking-card button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #2cb67d;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.ride-search-form button:hover,
+.feedback-form button:hover,
+.booking-card button:hover {
+  background: #248f63;
+}
+
+.rides-list,
+.bookings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.ride-card,
+.booking-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.msg {
+  color: #ff4444;
+  margin-top: 10px;
+}
+
+.logout-section {
+  text-align: center;
+}
+
+.logout-section button {
+  background: #ff4444;
+}
+
+.logout-section button:hover {
+  background: #cc0000;
+}
